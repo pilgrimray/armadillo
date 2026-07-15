@@ -1,0 +1,10 @@
+supplier_id,supplier_name,supplier_tier,region,reliability_tier,base_delivery_failure_rate,default_payment_terms,is_active,notes
+SUP-001,Aster Frameworks,manufacturer,North America,medium,0.050,net_30,true,Fictional supplier; no real company represented.
+SUP-002,Northstar Motion Systems,manufacturer,North America,high,0.030,net_30,true,Fictional supplier; no real company represented.
+SUP-003,HelioProp Components,manufacturer,Eastern Europe,medium,0.055,net_30,true,Fictional supplier; no real company represented.
+SUP-004,Vector Avionics Lab,manufacturer,Western Europe,medium,0.060,net_30,true,Fictional supplier; no real company represented.
+SUP-005,Cedar Navigation Works,manufacturer,North America,high,0.035,net_30,true,Fictional supplier; no real company represented.
+SUP-006,LumaSense Optics,manufacturer,East Asia,medium,0.070,net_30,true,Fictional supplier; no real company represented.
+SUP-007,Quartz Compute Systems,manufacturer,East Asia,medium,0.080,net_30,true,Fictional supplier; no real company represented.
+SUP-008,VoltEdge Energy,manufacturer,Southeast Asia,medium,0.055,net_30,true,Fictional supplier; no real company represented.
+SUP-009,Harbor Industrial Supply,distributor,North America,high,0.025,net_30,true,Fictional supplier; no real company represented.

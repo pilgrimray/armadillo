@@ -1,0 +1,20 @@
+supplier_component_id,supplier_id,component_id,qualification_status,allocation_share,min_order_quantity,unit_cost,currency,lead_time_days_mean,lead_time_days_std,lead_time_days_min,lead_time_days_max,delivery_failure_rate,defect_rate,capacity_per_90_days,notes
+SC-001,SUP-001,CMP-001,qualified,1.00,20,310.00,USD,24,5,16,38,0.067,0.022,420,Synthetic qualification and risk profile.
+SC-002,SUP-002,CMP-002,qualified,0.65,100,48.00,USD,18,4,10,30,0.041,0.021,1600,Synthetic qualification and risk profile.
+SC-003,SUP-003,CMP-002,qualified,0.35,80,44.50,USD,26,7,14,45,0.068,0.027,850,Synthetic qualification and risk profile.
+SC-004,SUP-003,CMP-003,qualified,0.70,100,22.00,USD,14,3,7,24,0.048,0.012,650,Synthetic qualification and risk profile.
+SC-005,SUP-009,CMP-003,qualified,0.30,50,25.50,USD,9,2,4,18,0.027,0.013,350,Synthetic qualification and risk profile.
+SC-006,SUP-004,CMP-004,qualified,0.60,25,185.00,USD,32,8,18,52,0.068,0.028,360,Synthetic qualification and risk profile.
+SC-007,SUP-005,CMP-004,backup,0.40,25,198.00,USD,24,6,14,42,0.048,0.023,280,Synthetic qualification and risk profile.
+SC-008,SUP-005,CMP-005,qualified,0.70,25,132.00,USD,20,5,12,34,0.041,0.019,420,Synthetic qualification and risk profile.
+SC-009,SUP-004,CMP-005,backup,0.30,25,138.00,USD,28,7,16,46,0.058,0.023,240,Synthetic qualification and risk profile.
+SC-010,SUP-004,CMP-006,qualified,0.55,30,74.00,USD,21,5,12,35,0.054,0.019,520,Synthetic qualification and risk profile.
+SC-011,SUP-009,CMP-006,qualified,0.45,30,79.00,USD,12,3,6,22,0.032,0.018,480,Synthetic qualification and risk profile.
+SC-012,SUP-006,CMP-007,qualified,1.00,20,420.00,USD,41,10,24,68,0.088,0.045,520,Synthetic qualification and risk profile.
+SC-013,SUP-007,CMP-008,qualified,1.00,20,365.00,USD,38,9,22,64,0.089,0.038,540,Synthetic qualification and risk profile.
+SC-014,SUP-008,CMP-009,qualified,0.55,100,96.00,USD,19,5,10,34,0.059,0.017,1200,Synthetic qualification and risk profile.
+SC-015,SUP-009,CMP-009,qualified,0.45,75,103.00,USD,13,3,7,24,0.027,0.020,950,Synthetic qualification and risk profile.
+SC-016,SUP-005,CMP-010,qualified,0.50,25,58.00,USD,18,4,10,30,0.037,0.022,520,Synthetic qualification and risk profile.
+SC-017,SUP-009,CMP-010,qualified,0.50,25,61.00,USD,11,3,6,20,0.030,0.013,430,Synthetic qualification and risk profile.
+SC-018,SUP-009,CMP-011,qualified,1.00,50,19.00,USD,10,2,5,18,0.027,0.009,900,Synthetic qualification and risk profile.
+SC-019,SUP-009,CMP-012,qualified,1.00,100,7.50,USD,7,2,3,14,0.019,0.006,1200,Synthetic qualification and risk profile.

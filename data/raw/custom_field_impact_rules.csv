@@ -1,0 +1,6 @@
+impact_rule_id,custom_field_id,trigger_value,affects_supplier_quality_score,usable_quantity_multiplier,additional_delay_days,additional_rework_cost_usd,available_for_simulation_input,is_informational_only,notes
+CIR-001,CFD-001,true,true,0.94,0,0.00,true,false,Synthetic demo rule; wrong color can reduce usable propeller quantity.
+CIR-002,CFD-002,true,false,1.00,0,0.00,false,true,Packaging damage is tracked but not always production-impacting.
+CIR-003,CFD-003,true,true,1.00,3,0.00,true,false,Missing documents may hold material until paperwork is resolved.
+CIR-004,CFD-004,minor,true,0.98,2,250.00,true,false,"Minor rework can affect cost, delay, and usable quantity."
+CIR-005,CFD-006,any,false,1.00,0,0.00,false,true,Shelf-life tracking can remain informational unless configured otherwise.

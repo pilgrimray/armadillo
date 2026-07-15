@@ -1,0 +1,13 @@
+component_id,component_name,component_category,unit_of_measure,criticality,is_substitutable,shelf_life_days,notes
+CMP-001,Airframe kit,mechanical,kit,high,false,,Synthetic component for W1-K3R bill of materials.
+CMP-002,Electric motor,propulsion,each,high,false,,Synthetic component for W1-K3R bill of materials.
+CMP-003,Propeller set,propulsion,set,medium,true,,Synthetic component for W1-K3R bill of materials.
+CMP-004,Flight controller,control_electronics,each,high,false,,Synthetic component for W1-K3R bill of materials.
+CMP-005,Navigation module,navigation,each,high,false,,Synthetic component for W1-K3R bill of materials.
+CMP-006,Radio module,communications,each,medium,true,,Synthetic component for W1-K3R bill of materials.
+CMP-007,Optical sensor,sensor,each,mission_critical,false,,Synthetic component for W1-K3R bill of materials.
+CMP-008,Compute module,compute,each,mission_critical,false,,Synthetic component for W1-K3R bill of materials.
+CMP-009,Battery pack,power,each,high,true,730,Synthetic component for W1-K3R bill of materials.
+CMP-010,Power distribution board,power_electronics,each,high,false,,Synthetic component for W1-K3R bill of materials.
+CMP-011,Wiring harness,cable,each,medium,true,,Synthetic component for W1-K3R bill of materials.
+CMP-012,Fastener set,hardware,set,low,true,,Synthetic component for W1-K3R bill of materials.

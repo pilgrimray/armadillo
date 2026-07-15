@@ -1,0 +1,5 @@
+delivery_record_id,purchase_order_id,supplier_id,component_id,promised_date,actual_date,ordered_quantity,received_quantity,accepted_quantity,rejected_quantity,delivery_status,issue_responsibility,notes
+DLV-001,PO-002,SUP-002,CMP-002,2026-07-17,2026-07-17,650,650,642,8,complete,supplier,Demo receipt for motor order; small quality rejection.
+DLV-002,PO-004,SUP-003,CMP-003,2026-07-21,2026-07-24,230,230,216,14,late_with_rejection,supplier,Demo occurrence of wrong color on propeller sets.
+DLV-003,PO-009,SUP-009,CMP-006,2026-07-19,2026-07-18,160,160,160,0,complete,none,Demo on-time and in-full delivery.
+DLV-004,PO-011,SUP-007,CMP-008,2026-08-21,2026-08-28,320,300,286,14,partial_late,shared,Demo late partial delivery with rework required.

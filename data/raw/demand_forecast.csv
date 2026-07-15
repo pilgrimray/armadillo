@@ -1,0 +1,2 @@
+forecast_id,product_id,forecast_date,period_start_date,period_end_date,target_quantity,demand_mean,demand_std,demand_distribution,service_target,notes
+FC-001,W1-K3R,2026-07-01,2026-07-01,2026-09-28,500,500,45,truncated_normal,0.900,Synthetic 90-day demand target over daily periods.

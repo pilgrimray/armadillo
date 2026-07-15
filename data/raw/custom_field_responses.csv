@@ -1,0 +1,6 @@
+custom_field_response_id,delivery_record_id,custom_field_id,value_boolean,value_integer,value_decimal,value_text,value_single_select,value_date,recorded_at,notes
+CFR-001,DLV-002,CFD-001,true,,,,,,2026-07-24,Wrong color observed on demo propeller delivery.
+CFR-002,DLV-002,CFD-002,false,,,,,,2026-07-24,Packaging intact.
+CFR-003,DLV-004,CFD-004,,,,,minor,,2026-08-28,Minor rework needed before use.
+CFR-004,DLV-001,CFD-006,,540,,,,,2026-07-17,Example integer custom value.
+CFR-005,DLV-004,CFD-002,true,,,,,,2026-08-28,Packaging damage noted on partial delivery.

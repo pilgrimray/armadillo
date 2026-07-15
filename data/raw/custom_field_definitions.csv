@@ -1,0 +1,7 @@
+custom_field_id,field_name,description,field_type,is_required,is_active,scope,scope_supplier_id,scope_component_id,scope_item_category,allowed_values,synthetic_demo_probability,notes
+CFD-001,Wrong color,Tracks whether received items do not match the specified color.,boolean,false,true,component,,CMP-003,,,0.080,Synthetic demonstration field for W1-K3R propeller sets; not a real-world estimate.
+CFD-002,Packaging damaged,Tracks visible damage to inbound packaging at receipt.,boolean,false,true,all_deliveries,,,,,0.050,General logistics quality field for any delivery.
+CFD-003,Certification documents missing,Tracks whether required certificates or paperwork are missing.,boolean,false,true,item_category,,,power,,0.030,Applicable to categories where documentation controls may matter.
+CFD-004,Rework required,Indicates whether received items require rework before use.,single-select,false,true,all_deliveries,,,,none|minor|major,0.060,Example field that may affect cost or usable quantity.
+CFD-005,Temperature at receipt,Records measured temperature at receipt when relevant.,decimal,false,true,item_category,,,power,,,Cross-industry example for cold-chain or sensitive materials.
+CFD-006,Remaining shelf life days,Records remaining shelf life at receipt.,integer,false,true,all_deliveries,,,,,,Industry-agnostic shelf-life tracking example.

@@ -1,0 +1,13 @@
+inventory_id,component_id,as_of_date,on_hand_quantity,reserved_quantity,quarantine_quantity,available_quantity,location_id,notes
+INV-001,CMP-001,2026-07-01,180,18,2,160,WH-A,Opening synthetic inventory; insufficient alone for 500 units.
+INV-002,CMP-002,2026-07-01,920,80,20,820,WH-A,Opening synthetic inventory; insufficient alone for 500 units.
+INV-003,CMP-003,2026-07-01,260,25,5,230,WH-A,Opening synthetic inventory; insufficient alone for 500 units.
+INV-004,CMP-004,2026-07-01,210,20,0,190,WH-A,Opening synthetic inventory; insufficient alone for 500 units.
+INV-005,CMP-005,2026-07-01,225,18,4,203,WH-A,Opening synthetic inventory; insufficient alone for 500 units.
+INV-006,CMP-006,2026-07-01,260,20,0,240,WH-A,Opening synthetic inventory; insufficient alone for 500 units.
+INV-007,CMP-007,2026-07-01,145,8,7,130,WH-A,Opening synthetic inventory; insufficient alone for 500 units.
+INV-008,CMP-008,2026-07-01,155,10,5,140,WH-A,Opening synthetic inventory; insufficient alone for 500 units.
+INV-009,CMP-009,2026-07-01,760,60,20,680,WH-A,Opening synthetic inventory; insufficient alone for 500 units.
+INV-010,CMP-010,2026-07-01,240,20,0,220,WH-A,Opening synthetic inventory; insufficient alone for 500 units.
+INV-011,CMP-011,2026-07-01,300,20,0,280,WH-A,Opening synthetic inventory; insufficient alone for 500 units.
+INV-012,CMP-012,2026-07-01,380,30,0,350,WH-A,Opening synthetic inventory; insufficient alone for 500 units.

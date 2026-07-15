@@ -1,0 +1,13 @@
+bom_id,product_id,component_id,quantity_per_unit,scrap_allowance_rate,effective_start_date,effective_end_date,is_required,notes
+BOM-001,W1-K3R,CMP-001,1,0.020,2026-07-01,,true,Required for one finished W1-K3R unit.
+BOM-002,W1-K3R,CMP-002,4,0.020,2026-07-01,,true,Required for one finished W1-K3R unit.
+BOM-003,W1-K3R,CMP-003,1,0.020,2026-07-01,,true,Required for one finished W1-K3R unit.
+BOM-004,W1-K3R,CMP-004,1,0.020,2026-07-01,,true,Required for one finished W1-K3R unit.
+BOM-005,W1-K3R,CMP-005,1,0.020,2026-07-01,,true,Required for one finished W1-K3R unit.
+BOM-006,W1-K3R,CMP-006,1,0.020,2026-07-01,,true,Required for one finished W1-K3R unit.
+BOM-007,W1-K3R,CMP-007,1,0.020,2026-07-01,,true,Required for one finished W1-K3R unit.
+BOM-008,W1-K3R,CMP-008,1,0.020,2026-07-01,,true,Required for one finished W1-K3R unit.
+BOM-009,W1-K3R,CMP-009,2,0.020,2026-07-01,,true,Required for one finished W1-K3R unit.
+BOM-010,W1-K3R,CMP-010,1,0.020,2026-07-01,,true,Required for one finished W1-K3R unit.
+BOM-011,W1-K3R,CMP-011,1,0.010,2026-07-01,,true,Required for one finished W1-K3R unit.
+BOM-012,W1-K3R,CMP-012,1,0.010,2026-07-01,,true,Required for one finished W1-K3R unit.
